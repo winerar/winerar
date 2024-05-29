@@ -73,6 +73,7 @@ Currently, **React Web Engineer at [Martspec LLC](https://martspec.com)**
 ![VS Code](https://img.shields.io/badge/-VS%20Code-000?&logo=Visual-Studio-Code)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-000?&logo=Jupyter)
 ![Insomnia](https://img.shields.io/badge/-Insomnia-000?&logo=Insomnia)
+![Firebase](https://img.shields.io/badge/-Firebase-000?&logo=Firebase)
 ![Figma](https://img.shields.io/badge/-Figma-000?&logo=Figma)
 
 #### Databases
