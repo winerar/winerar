@@ -43,6 +43,7 @@ Currently, **React Web Engineer at [Martspec LLC](https://martspec.com)**
 #### Frontend development
 
 ![React](https://img.shields.io/badge/-React-000?&logo=React)
+![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=Next.js)
 ![Redux](https://img.shields.io/badge/-Redux-000?&logo=Redux)
 ![MUI](https://img.shields.io/badge/-MUI-000?&logo=MUI)
 ![SCSS](https://img.shields.io/badge/-SCSS-000?&logo=Sass)
@@ -65,11 +66,13 @@ Currently, **React Web Engineer at [Martspec LLC](https://martspec.com)**
 
 ![Git](https://img.shields.io/badge/-Git-000?&logo=Git)
 ![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=GitHub)
+![GitLab](https://img.shields.io/badge/-GitLab-000?&logo=GitLab)
 ![Jest](https://img.shields.io/badge/-Jest-000?&logo=Jest)
 ![MS Visual Studio](https://img.shields.io/badge/-Visual%20Studio-000?&logo=Visual-Studio)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-000?&logo=Visual-Studio-Code)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-000?&logo=Jupyter)
 ![Insomnia](https://img.shields.io/badge/-Insomnia-000?&logo=Insomnia)
+![Figma](https://img.shields.io/badge/-Figma-000?&logo=Figma)
 
 <!--
 ### Services & Frameworks: 
