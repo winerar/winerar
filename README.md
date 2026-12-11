@@ -1,82 +1,51 @@
-# Alexander Karachevtsev
+<a href="https://winerar.github.io"><img src="https://winerar.github.io/favicon.svg" width="48" height="48" alt="cube"></a>
 
-## Frontend Developer
+# alexander karachevtsev
 
-Currently, **React Web Engineer at [Graebert](https://graebert.com)**
+**frontend developer** · react / typescript · buenos aires, remote
 
-### Me around the web
+i build product ui for the cloud cad platform ares kudo and the ares cad editor at [graebert](https://www.graebert.com/): design systems, themes, complex dialogs, component libraries. i also write ui autotests in java/selenium and developer tools for teams and ai agents. in my own time i ship a native android app in kotlin and very light static sites.
 
-&emsp;
-<a href="https://www.linkedin.com/in/alexander-karachevtsev/">
-    ![Linkedin: alexander-karachevtsev](https://img.shields.io/badge/-Alexander%20Karachevtsev-blue?style=flat-rounded&logo=Linkedin&logoColor=white)
-</a>
-<a href="https://t.me/winerar">
-    ![Telegram: winerar](https://img.shields.io/badge/-winerar-blue?style=flat-rounded&logo=Telegram&logoColor=white)
-</a>
-<a href="https://ru.hexlet.io/u/winerar">
-    ![Hexlet: winerar](https://img.shields.io/badge/-winerar-white?style=flat-rounded&logo=Hexlet&logoColor=black)
-</a>
-<a href="https://www.hackerrank.com/m_winerar">
-    ![HackerRank: winerar](https://img.shields.io/badge/-m_winerar-2EC866?style=flat-rounded&logo=HackerRank&logoColor=white)
-</a>
-<a href="https://github.com/winerar">
-    ![GitHub: winerar](https://img.shields.io/github/followers/winerar?label=follow&style=social)
-</a>
+[site](https://winerar.github.io) · [cv (pdf)](https://winerar.github.io/Alexander-Karachevtsev-Frontend-Developer-CV.pdf) · [linkedin](https://www.linkedin.com/in/alexander-karachevtsev/) · [telegram](https://t.me/winerar)
 
-&emsp;
+### /stack
 
-### My GitHub Stats and Activity
+![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat-square&logo=typescript&logoColor=fff)
+![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat-square&logo=javascript&logoColor=fff)
+![React](https://img.shields.io/badge/-React-000?style=flat-square&logo=react&logoColor=fff)
+![Preact](https://img.shields.io/badge/-Preact-000?style=flat-square&logo=preact&logoColor=fff)
+![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff)
+![MUI](https://img.shields.io/badge/-MUI-000?style=flat-square&logo=mui&logoColor=fff)
+![Tailwind](https://img.shields.io/badge/-Tailwind-000?style=flat-square&logo=tailwindcss&logoColor=fff)
+![TanStack Query](https://img.shields.io/badge/-TanStack%20Query-000?style=flat-square&logo=reactquery&logoColor=fff)
+![MobX](https://img.shields.io/badge/-MobX-000?style=flat-square&logo=mobx&logoColor=fff)
+![Redux](https://img.shields.io/badge/-Redux-000?style=flat-square&logo=redux&logoColor=fff)
+![Vite](https://img.shields.io/badge/-Vite-000?style=flat-square&logo=vite&logoColor=fff)
+![Vitest](https://img.shields.io/badge/-Vitest-000?style=flat-square&logo=vitest&logoColor=fff)
+<br>
+![Selenium](https://img.shields.io/badge/-Selenium-000?style=flat-square&logo=selenium&logoColor=fff)
+![Java](https://img.shields.io/badge/-Java-000?style=flat-square&logo=openjdk&logoColor=fff)
+![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat-square&logo=nodedotjs&logoColor=fff)
+![Claude Code](https://img.shields.io/badge/-Claude%20Code%20·%20MCP-000?style=flat-square&logo=claude&logoColor=fff)
+![Kotlin](https://img.shields.io/badge/-Kotlin-000?style=flat-square&logo=kotlin&logoColor=fff)
+![Jetpack Compose](https://img.shields.io/badge/-Jetpack%20Compose-000?style=flat-square&logo=jetpackcompose&logoColor=fff)
+![Firebase](https://img.shields.io/badge/-Firebase-000?style=flat-square&logo=firebase&logoColor=fff)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-000?style=flat-square&logo=githubactions&logoColor=fff)
+![Figma](https://img.shields.io/badge/-Figma-000?style=flat-square&logo=figma&logoColor=fff)
 
-[![Alexander's GitHub stats](https://github-readme-stats.vercel.app/api?username=winerar)](https://github.com/anuraghazra/github-readme-stats)
+### /projects
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=winerar&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+| | | |
+|---|---|---|
+| **monisto** | family budget for android: many currencies, offline-first, family sync without own servers | kotlin · compose · kmp · room · firebase · [monisto.app](https://monisto.app) |
+| **monisto.app** | the app's site: prerendered pages, three languages, react in the source and preact in the browser | react · preact · vite · tailwind · [repo](https://github.com/winerar/monisto-site) |
+| **ekaterinazhuk.ru** | site for a clinical psychologist with a blog, psychological tests and an admin panel | next.js · typescript · tailwind · surveyjs · [site](https://ekaterinazhuk.ru) |
+| **winerar.github.io** | this portfolio: every page is a face of a cube, two colours, 1px lines | preact · typescript · css 3d · [site](https://winerar.github.io) · [repo](https://github.com/winerar/winerar.github.io) |
 
-### My Skills
+### /experience
 
-#### Programming languages
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript&logoColor=007ACC)
-![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
-![C#](https://img.shields.io/badge/-C%23-000?&logo=CSharp)
-
-#### Frontend development
-
-![React](https://img.shields.io/badge/-React-000?&logo=React)
-![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=Next.js)
-![Redux](https://img.shields.io/badge/-Redux-000?&logo=Redux)
-![SCSS](https://img.shields.io/badge/-SCSS-000?&logo=Sass)
-![CSS](https://img.shields.io/badge/-CSS-000?&logo=CSS3)
-![HTML](https://img.shields.io/badge/-HTML-000?&logo=HTML5)
-![Pug](https://img.shields.io/badge/-Pug-000?&logo=Pug)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-000?&logo=bootstrap)
-![MUI](https://img.shields.io/badge/-MUI-000?&logo=MUI)
-
-#### Backend development
-
-![Node.js](https://img.shields.io/badge/-Node%2Ejs-000?&logo=Node%2Ejs)
-![Express](https://img.shields.io/badge/-Express-000?&logo=Express)
-
-#### Desktop development
-
-![.NET Framework](https://img.shields.io/badge/-%2ENET%20Framework-000?&logo=dotnet)
-![DevExpress](https://img.shields.io/badge/-DevExpress-000?&logo=DevExpress)
-![Unity](https://img.shields.io/badge/-Unity-000?&logo=Unity)
-
-#### Misc tools
-
-![Git](https://img.shields.io/badge/-Git-000?&logo=Git)
-![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=GitHub)
-![GitLab](https://img.shields.io/badge/-GitLab-000?&logo=GitLab)
-![Jest](https://img.shields.io/badge/-Jest-000?&logo=Jest)
-![MS Visual Studio](https://img.shields.io/badge/-Visual%20Studio-000?&logo=Visual-Studio)
-![VS Code](https://img.shields.io/badge/-VS%20Code-000?&logo=Visual-Studio-Code)
-![Jupyter](https://img.shields.io/badge/-Jupyter-000?&logo=Jupyter)
-![Insomnia](https://img.shields.io/badge/-Insomnia-000?&logo=Insomnia)
-![Firebase](https://img.shields.io/badge/-Firebase-000?&logo=Firebase)
-![Figma](https://img.shields.io/badge/-Figma-000?&logo=Figma)
-
-#### Databases
-
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
-![MS SQL Server](https://img.shields.io/badge/-Microsoft%20SQL%20Server-000?&logo=Microsoft%20SQL%20Server)
+- **graebert** · frontend developer · 2024 — now
+- **metalamp** · frontend react developer · 2024
+- **martspec** · react web engineer · 2023 — 2024
+- **freelance** · frontend developer · 2022 — 2024
+- **developer express** · .net support developer · 2022
